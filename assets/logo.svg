@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120">
+  <defs><linearGradient id="massa" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#FFD36E"/><stop offset="100%" stop-color="#E6A800"/></linearGradient></defs>
+  <circle cx="60" cy="60" r="52" fill="url(#massa)" stroke="#8B2E24" stroke-width="10"/>
+  <circle cx="60" cy="60" r="40" fill="none" stroke="#8B2E24" stroke-width="6"/>
+  <circle cx="60" cy="45" r="6" fill="#8B2E24"/>
+  <circle cx="45" cy="70" r="6" fill="#8B2E24"/>
+  <circle cx="75" cy="75" r="6" fill="#8B2E24"/>
+  <path d="M60 15 V105" stroke="#8B2E24" stroke-width="4"/>
+  <g font-family="Poppins, Arial, sans-serif" font-weight="800" fill="#0D3B2E">
+    <text x="115" y="55" font-size="36">SELETTA</text>
+    <text x="115" y="92" font-size="34">PIZZA</text>
+  </g>
+</svg>

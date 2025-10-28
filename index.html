@@ -1,0 +1,131 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Seletta Pizza — produção limitada, três sabores clássicos com ingredientes selecionados.">
+  <title>Seletta Pizza — Premium artesanal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0D3B2E">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><img src="assets/logo.png" alt="Logo oficial Seletta Pizza"></div>
+      <div class="actions">
+        <a class="btn btn-outline" href="#menu">Cardápio</a>
+        <a class="btn btn-primary" href="https://wa.me/5522998773096?text=Olá!%20Quero%20garantir%20minha%20pizza%20na%20próxima%20fornada." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container wrap">
+        <div>
+          <span class="badge">Produção limitada</span>
+          <h1 class="title">Pizza para poucos — e inesquecível.</h1>
+          <p class="lead">Fazemos produção <strong>1 a 2 vezes por mês</strong> em pequenos lotes, com ingredientes frescos e receita autoral. Qualidade acima de tudo.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+            <a class="btn btn-primary" href="https://wa.me/5522998773096?text=Quero%20garantir%20minha%20pizza%20Seletta!" target="_blank" rel="noopener">🍕 Garantir minha pizza</a>
+            <a class="btn btn-secondary" href="https://www.instagram.com/seletta_pizza/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+          <p style="margin-top:14px;color:#333">Próxima fornada: <strong id="next-date">08/11</strong></p>
+        </div>
+        <div class="visual" role="img" aria-label="Pizza artesanal recém-saída do forno"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Como trabalhamos</h2>
+        <p style="margin:0 0 20px">Carinho, atenção e entrega no mesmo dia da produção.</p>
+        <div class="grid-3">
+          <div class="card"><h3>1–2x por mês</h3><p>Pequenos lotes para controle absoluto de qualidade. Cada pizza recebe tempo e cuidado.</p></div>
+          <div class="card"><h3>Pedido pelo WhatsApp</h3><p>Atendimento simples e atencioso. Clique nos botões para falar com a gente.</p></div>
+          <div class="card"><h3>Entrega no mesmo dia</h3><p>Regiões centrais têm <strong>frete grátis</strong>. Outras áreas, consulte condições.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section menu">
+      <div class="container">
+        <h2>Três sabores clássicos, feitos com excelência</h2>
+        <p class="price">R$ 50,00 <span style="font-weight:700;color:#fff;opacity:.9">• 35 cm • 8 fatias</span></p>
+        <div class="grid-3 cards">
+          <div class="card">
+            <h3>Calabresa</h3>
+            <p class="meta">Molho artesanal, mussarela de verdade, calabresa fatiada, cebola, azeitona e orégano.</p>
+          </div>
+          <div class="card">
+            <h3>Frango com Catupiry®</h3>
+            <p class="meta">Frango desfiado temperado na casa, catupiry cremoso, mussarela e orégano.</p>
+          </div>
+          <div class="card">
+            <h3>Napolitana</h3>
+            <p class="meta">Mussarela, presunto, rodelas de tomate fresco e orégano. Simples e perfeita.</p>
+          </div>
+        </div>
+        <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-secondary" href="https://wa.me/5522998773096?text=Quero%20encomendar%20uma%20Seletta%20Pizza." target="_blank" rel="noopener">Encomendar agora</a>
+          <a class="btn btn-outline" href="#qualidade">Por que somos diferentes</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="qualidade" class="section ingredients">
+      <div class="container">
+        <h2>Ingredientes que falam por si</h2>
+        <p>Queijos de qualidade, tomates selecionados e manjericão fresco.</p>
+        <div class="grid-3">
+          <div class="card"><img src="assets/cheese.jpg" alt="Queijo derretendo"><div style="padding:16px"><h3>Queijos de verdade</h3><p>Derretimento perfeito, sabor marcante e zero atalho.</p></div></div>
+          <div class="card"><img src="assets/tomato.jpg" alt="Tomates frescos e molho caseiro"><div style="padding:16px"><h3>Tomates frescos</h3><p>Molho caseiro com tomates maduros — base de um sabor honesto.</p></div></div>
+          <div class="card"><img src="assets/basil.jpg" alt="Manjericão fresco"><div style="padding:16px"><h3>Manjericão aromático</h3><p>Cheiro que anuncia a pizza chegando. É impossível confundir.</p></div></div>
+        </div>
+
+        <div class="banner">
+          <div>
+            <div class="line">Próxima fornada</div>
+            <div class="big" id="next-date-banner">08/11</div>
+            <div class="line">R$ 50,00 • 35 cm • 8 fatias</div>
+          </div>
+          <a class="btn btn-secondary" href="https://wa.me/5522998773096?text=Quero%20garantir%20minha%20pizza%20na%20próxima%20fornada!" target="_blank" rel="noopener">Garantir pedido</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <div class="container">
+        <h2>Dúvidas rápidas</h2>
+        <div class="q"><strong>Produzem todos os dias?</strong><div class="a"><p>Não. Produzimos 1 a 2 vezes no mês, em lotes pequenos. É o que garante qualidade.</p></div></div>
+        <div class="q"><strong>Como faço o pedido?</strong><div class="a"><p>Pelo WhatsApp. Use os botões do site.</p></div></div>
+        <div class="q"><strong>Tem taxa de entrega?</strong><div class="a"><p>Regiões centrais têm frete grátis. Outras regiões: confirmar pelo WhatsApp.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+      <div class="logo">
+        <img src="assets/logo.png" width="40" height="40" alt="Logo oficial Seletta Pizza">
+        <div><strong>Seletta Pizza</strong><br><span>Produzida com tempo, entregue com carinho.</span></div>
+      </div>
+      <div class="right">
+        <a class="ig" href="https://www.instagram.com/seletta_pizza/" target="_blank" rel="noopener">Instagram</a>
+        <a class="wa" href="https://wa.me/5522998773096" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-fab" href="https://wa.me/5522998773096?text=Olá!%20Quero%20encomendar%20minha%20pizza%20Seletta." target="_blank" rel="noopener" aria-label="Pedir no WhatsApp">Pedir no WhatsApp</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
